@@ -1,0 +1,33 @@
+{
+  "resumen": {
+    "mejor_modelo": "ANNR",
+    "mejor_rmse": 2.88,
+    "mejor_mae": 1.837,
+    "mejor_r2": 0.904,
+    "mejor_rmse_std": 0.252,
+    "segundo_modelo": "SVMR",
+    "segundo_rmse": 3.078,
+    "modelo_menor_mae": "SVMR",
+    "menor_mae": 1.801,
+    "baseline_rmse": 5.855,
+    "baseline_r2": 0.603,
+    "mejora_rmse_pct": 50.8,
+    "holdout_repetido_mejor": {
+      "modelo": "RFR",
+      "RMSE_medio": 2.8776471640624166,
+      "RMSE_sd": 0.19793120728992517,
+      "MAE_medio": 1.8566536279878012,
+      "MAE_sd": 0.09681383709329416,
+      "R2_medio": 0.8921287202611154,
+      "R2_sd": 0.019503055898593396,
+      "repeticiones": 10
+    },
+    "mejor_holdout_repetido": "RFR"
+  },
+  "baseline": {
+    "MSE": 34.28543263014337,
+    "RMSE": 5.855376386718737,
+    "MAE": 4.060092023472476,
+    "R2": 0.6025393484126786
+  }
+}

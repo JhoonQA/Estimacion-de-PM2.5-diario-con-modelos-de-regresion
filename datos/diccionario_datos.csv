@@ -1,0 +1,38 @@
+﻿columna;descripcion;unidad;rol
+estacion;Código de la estación de monitoreo;-;ID
+fecha;Fecha del registro diario;AAAA-MM-DD;ID
+anio;Año del registro;año;EDA
+mes;Mes del registro (1-12);mes;EDA
+dia_semana;Día de la semana (0=lunes);día;EDA
+pm25_ug_m3;Media diaria de PM2.5;µg/m³;Y
+pm25_ug_m3_max;Máximo horario de PM2.5 del día;µg/m³;calidad
+pm25_ug_m3_n;Número de horas válidas de PM2.5;horas;calidad
+pm10_ug_m3;Media diaria de PM10;µg/m³;X
+pm10_ug_m3_max;Máximo horario de PM10 del día;µg/m³;calidad
+pm10_ug_m3_n;Número de horas válidas de PM10;horas;calidad
+temperatura_media_c;Temperatura media diaria;°C;X
+temperatura_min_c;Temperatura mínima diaria;°C;EDA
+temperatura_max_c;Temperatura máxima diaria;°C;EDA
+temperatura_rango_c;Máximo menos mínimo de temperatura;°C;X
+humedad_media_pct;Humedad relativa media;%;X
+humedad_min_pct;Humedad relativa mínima;%;EDA
+humedad_max_pct;Humedad relativa máxima;%;EDA
+viento_medio_ms;Velocidad media del viento;m/s;X
+viento_max_ms;Velocidad máxima del viento;m/s;X
+direccion_sin;Seno de la dirección media del viento;-;X
+direccion_cos;Coseno de la dirección media del viento;-;X
+presion_hpa;Presión barométrica media (convertida a hPa);hPa;X
+precipitacion_total_mm;Precipitación acumulada diaria;mm;EDA
+precipitacion_max_mm;Precipitación horaria máxima;mm;EDA
+precipitacion_log_mm;log(1 + precipitación acumulada);log(mm);X
+mes_sin;Seno de la estacionalidad mensual;-;X
+mes_cos;Coseno de la estacionalidad mensual;-;X
+dia_anio_sin;Seno de la estacionalidad diaria;-;X
+dia_anio_cos;Coseno de la estacionalidad diaria;-;X
+fin_semana;Indicador de sábado o domingo;0/1;X
+departamento;Departamento de la estación;-;metadata
+provincia;Provincia de la estación;-;metadata
+distrito;Distrito de la estación;-;metadata
+altitud_m;Altitud de la estación;m;metadata
+este_utm;Coordenada UTM Este;m;metadata
+norte_utm;Coordenada UTM Norte;m;metadata

@@ -289,7 +289,6 @@ def construir_dataset(
         how="left",
     )
 
-    # Estaciones con PM2.5 casi siempre en cero: fallo instrumental, no aire limpio.
     cero = m.groupby("NOMBRE_PUNTO")["pm25_ug_m3"].apply(
         lambda s: float((s == 0).mean())
     )
@@ -298,11 +297,9 @@ def construir_dataset(
     audit["estaciones_excluidas_cero"] = sorted(malas)
     audit["filas_tras_cero"] = int(len(m))
 
-    # Mínimo de seis observaciones horarias para una media diaria estable.
     m = m[m["pm25_ug_m3_n"] >= 6].copy()
     audit["filas_tras_horas"] = int(len(m))
 
-    # La meteorología y PM10 deben estar disponibles para el mismo día.
     m = m.dropna(
         subset=["temperatura_media_c", "humedad_media_pct", "viento_medio_ms", "pm10_ug_m3"]
     ).copy()
@@ -318,7 +315,6 @@ def construir_dataset(
     audit["filas_finales"] = int(len(m))
     audit["estaciones_finales"] = int(m["NOMBRE_PUNTO"].nunique())
 
-    # Variables de calendario y transformaciones monótonas.
     m["anio"] = m["fecha"].dt.year
     m["mes"] = m["fecha"].dt.month
     m["dia_semana"] = m["fecha"].dt.day_of_week
@@ -373,7 +369,6 @@ def construir_dataset(
     m = m[[c for c in orden if c in m.columns]]
     m = m.sort_values(["estacion", "fecha"]).reset_index(drop=True)
 
-    # Tabla de auditoría por estación, con el motivo de inclusión/exclusión.
     est = est.rename(columns={"NOMBRE_PUNTO": "estacion"})
     est = est.merge(
         m.groupby("estacion")

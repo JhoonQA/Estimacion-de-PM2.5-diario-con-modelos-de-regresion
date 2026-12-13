@@ -1,6 +1,6 @@
 # Proyecto OEFA · Calidad del aire
 
-Código del pipeline KDD para estimar la concentración diaria de PM2.5 en las estaciones de vigilancia del OEFA. Incluye la preparación de datos, el entrenamiento y la validación de seis regresores, y las figuras de comparación y diagnóstico. No incluye datos, resultados ni artefactos.
+Estimación de la concentración diaria de PM2.5 en las estaciones de vigilancia del OEFA. Incluye la preparación de datos, el entrenamiento y la validación de seis regresores, y las figuras de comparación y diagnóstico.
 
 ## Datos
 
